@@ -1,7 +1,3 @@
-https://arxiv.org/abs/2609.24122
-https://arxiv.org/abs/2609.24983
-https://arxiv.org/abs/2609.28470
-https://arxiv.org/abs/2609.20408
 https://arxiv.org/abs/2609.24352
 https://arxiv.org/abs/2610.21149
 https://ai2roi.substack.com/p/ai-to-roi-news-and-analysis-october-c69
@@ -13,3 +9,7 @@ https://arxiv.org/html/2611.09791
 https://arxiv.org/abs/2611.21251
 https://arxiv.org/html/2611.19220
 https://arxiv.org/pdf/2611.25135
+https://arxiv.org/abs/2611.24971
+https://arxiv.org/pdf/2611.30494v1
+https://arxiv.org/pdf/2611.14828
+https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25-2026/
