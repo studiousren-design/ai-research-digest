@@ -1,6 +1,3 @@
-https://arxiv.org/html/2610.15661
-https://arxiv.org/html/2610.24913
-https://arxiv.org/abs/2610.22294
 https://arxiv.org/abs/2610.38220
 https://arxiv.org/html/2611.09791
 https://arxiv.org/abs/2611.21251
@@ -13,3 +10,6 @@ https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-november-25
 https://arxiv.org/pdf/2611.34432
 https://arxiv.org/pdf/2612.05696
 https://aiweekly.co/alerts/openai-claims-ai-disproved-smooth-4d-poincar-conjecture
+https://arxiv.org/abs/2612.16519
+https://arxiv.org/html/2612.11190v1
+https://arxiv.org/html/2612.21169v1
